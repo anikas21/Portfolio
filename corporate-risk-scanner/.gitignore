@@ -1,0 +1,13 @@
+# Secrets - never commit
+.streamlit/secrets.toml
+.env
+app_original_with_keys.py
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
