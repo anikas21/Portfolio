@@ -87,4 +87,4 @@ An R Shiny app that Bornita Chowdhury and I built using five years of Google Tre
 
 With Vrinda Surati, I built a decision tree and a Naive Bayes classifier in R to sort 1,000 Fiji earthquakes into low, medium and high magnitude. The pruned tree reached 73.7% test accuracy with 10-fold cross-validation. The number of stations that recorded a quake and its depth were the best predictors.
 
-[Code and report](fiji-earthquake-classification/)
+[Code and details](fiji-earthquake-classification/)

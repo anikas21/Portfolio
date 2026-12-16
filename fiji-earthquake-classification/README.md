@@ -19,6 +19,5 @@ of reporting stations.
 
 ## Files
 - `fiji.rmd`: full analysis (open in RStudio and run all chunks)
-- `Data 101 Project- Anika Sharma and Vrinda Surati.pdf`: project report
 
 *Team project by Anika Sharma and Vrinda Surati.*
