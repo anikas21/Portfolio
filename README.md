@@ -36,6 +36,15 @@ topic comparisons and the most-searched topic in each state.
 
 `R` `Shiny` `Google Trends API` `data visualization` `maps`
 
+### 🌡️ [Hotter Summers, Higher Bills](https://public.tableau.com/app/profile/anika.sharma1809/viz/HotterSummersHigherBills/TeamDashboard) · Tableau
+An interactive Tableau Public dashboard that uses NOAA climate data for Middlesex County, NJ (1900–2026) to
+ask whether New Jersey summers are getting more extreme, and what that means for air-conditioning demand
+and families' energy bills.
+- Every decade since the 1990s has been warmer than the 20th-century average in every summer month
+- Yearly cooling demand rose from ~650–750 cooling degree days in the early 1900s to over 1,100 in the 2010s–2020s
+
+`Tableau` `NOAA data` `data visualization` `storytelling`
+
 ### 🌏 [Seismic Activity Classification: Fiji Earthquakes](fiji-earthquake-classification/) · R
 Decision tree and Naive Bayes classifiers that sort 1,000 Fiji earthquakes into low, medium and high
 magnitude classes from depth, location and number of reporting stations.
