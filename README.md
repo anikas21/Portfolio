@@ -6,7 +6,7 @@ Most of my projects sit where data meets politics, policy and climate, like whet
 
 **Tools I use most:** Python (pandas, scikit-learn, Streamlit), R (tidyverse, Shiny, caret), SQL/SQLite, Tableau, Git
 
-Email: anika.sharma2419@gmail.com
+Email: anika.sharma2419@gmail.com · [LinkedIn](https://www.linkedin.com/in/anika-sharma-341378389)
 
 ## Projects
 
