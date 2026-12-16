@@ -1,18 +1,16 @@
 ---
 title: "Seismic Activity in Fiji"
-output: html_notebook
+output: github_document
 ---
 
-Import Libraries 
-```{r}
-install.packages("klaR")
-install.packages("naivebayes")
-install.packages("rpart")
-install.packages("rpart.plot")
-install.packages("caret")
-```
+Classifying 1,000 Fiji earthquakes (R's built-in `quakes` dataset) into low, medium and high magnitude using depth, location and the number of stations that recorded each quake.
+
+## Load libraries
 
 ```{r}
+# Run once if you don't have these packages yet:
+# install.packages(c("klaR", "naivebayes", "rpart", "rpart.plot", "caret"))
+
 library(naivebayes)
 library(klaR)
 library(rpart)
@@ -20,7 +18,8 @@ library(rpart.plot)
 library(caret)
 ```
 
-Import Data Set 
+## Load the data
+
 ```{r}
 set.seed(1234)
 
@@ -32,7 +31,8 @@ str(quakes)
 head(quakes)
 ```
 
-GRAPHS 
+## Explore the magnitudes
+
 ```{r}
 #BARPLOT 
 magnitude <- quakes$mag
@@ -53,9 +53,9 @@ main = "Proportions of Earthquakes")
 
 #DOTPLOT
 plot(magnitude,
-xlab = "Number of Earthquakes",
+xlab = "Earthquake (row in dataset)",
 ylab = "Magnitude",
-main = "Number of Earthquakes vs. Magnitude")
+main = "Magnitude of Each Earthquake")
 
 #BOXPLOT
 boxplot(quakes$mag,
@@ -64,7 +64,10 @@ main = "Boxplot of Earthquake Magnitudes",
 ylab = "Magnitude")
 ```
 
-CONFUSION MATRIX, DECISION TREES 
+## Decision tree
+
+Magnitudes are grouped into Low (4.5 and under), Medium (4.5 to 5.0) and High (over 5.0). The data is split 70/30 into training and test sets.
+
 ```{r}
 set.seed(123) 
 data(quakes) 
@@ -85,7 +88,8 @@ pred_tree <- predict(quake_tree, test_data, type = "class")
 confusionMatrix(pred_tree, test_data$mag_cat)
 ```
 
-PRUNING TREE
+## Pruned decision tree
+
 ```{r}
 printcp(quake_tree)
 best_cp <- quake_tree$cptable[which.min(quake_tree$cptable[,"xerror"]),"CP"]
@@ -98,7 +102,8 @@ pruned_pred <- predict(pruned_quake_tree, test_data, type = "class")
 confusionMatrix(pruned_pred, test_data$mag_cat)
 ```
 
-Ten fold cross validation 
+## Decision tree with 10-fold cross-validation
+
 ```{r}
 cv_ctrl <- trainControl(method = "cv", number = 10)
 
@@ -116,7 +121,8 @@ cv_pred <- predict(cv_tree, test_data)
 confusionMatrix(cv_pred, test_data$mag_cat)
 ```
 
-NAIVE BAYES 
+## Naive Bayes
+
 ```{r}
 library(klaR)
 library(naivebayes)

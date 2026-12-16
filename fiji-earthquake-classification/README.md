@@ -18,6 +18,7 @@ of reporting stations.
   recorded by more stations, which makes sense physically.
 
 ## Files
-- `fiji.rmd`: full analysis (open in RStudio and run all chunks)
+- `fiji.md`: the full analysis with all charts and model results (easiest to read on GitHub)
+- `fiji.rmd`: the R Markdown source (open in RStudio and click Knit to re-run)
 
 *Team project by Anika Sharma and Vrinda Surati.*
