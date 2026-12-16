@@ -123,7 +123,9 @@ confusionMatrix(cv_pred, test_data$mag_cat)
 
 ## Naive Bayes
 
-```{r}
+`klaR` prints a warning for every test earthquake where all three class probabilities round to zero, so those warnings are hidden here to keep the output readable.
+
+```{r, warning=FALSE}
 library(klaR)
 library(naivebayes)
 library(caret)
