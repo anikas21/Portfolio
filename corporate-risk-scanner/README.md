@@ -1,4 +1,4 @@
-# 🏛️ Corporate Risk & Policy Scanner
+# Corporate Risk & Policy Scanner
 
 A Streamlit dashboard that scans recent news about a company, flags **compliance risks**
 (antitrust, data privacy, environmental, labor) with a machine-learning text classifier,
