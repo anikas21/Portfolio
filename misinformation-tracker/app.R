@@ -187,8 +187,8 @@ server <- function(input, output, session) {
       div(style = "
           border: 2px solid #cc0000;
           background-color: #fff5f5;
-          padding: 25px:
-          margin-top:25px:
+          padding: 25px;
+          margin-top:25px;
           width: 70%;
           text-align: center; 
           font-size: 16px !important;
@@ -210,8 +210,8 @@ server <- function(input, output, session) {
       div(style = "
           border: 2px solid #cc0000;
           background-color: #fff5f5;
-          padding: 25px:
-          margin-top:25px:
+          padding: 25px;
+          margin-top:25px;
           width: 70%;
           text-align: center; 
           font-size: 16px !important;
@@ -232,8 +232,8 @@ server <- function(input, output, session) {
       div(style = "
           border: 2px solid #cc0000;
           background-color: #fff5f5;
-          padding: 25px:
-          margin-top:25px:
+          padding: 25px;
+          margin-top:25px;
           width: 70%;
           text-align: center; 
           font-size: 16px !important;
@@ -254,8 +254,8 @@ server <- function(input, output, session) {
       div(style = "
           border: 2px solid #cc0000;
           background-color: #fff5f5;
-          padding: 25px:
-          margin-top:25px:
+          padding: 25px;
+          margin-top:25px;
           width: 70%;
           text-align: center; 
           font-size: 16px !important;

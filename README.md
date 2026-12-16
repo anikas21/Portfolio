@@ -15,7 +15,7 @@ Email: anika.sharma2419@gmail.com
 | [Corporate Risk & Policy Scanner](#corporate-risk-scanner) | Can news coverage be used to flag a company's compliance risks? | Python, scikit-learn, Gemini API |
 | [Disasters & Congress](#disasters-and-congress) | Do natural disasters change how Congress votes on environmental bills? | Python, SQLite |
 | [Hotter Summers, Higher Bills](#hotter-summers-higher-bills) | Are New Jersey summers getting more extreme? | Tableau |
-| [Misinformation Search Tracker](#misinformation-search-tracker) | Where and when do people search for conspiracy theories? | R Shiny |
+| [Social Media Misinformation Tracker](#misinformation-search-tracker) | Where and when do people search for conspiracy theories? | R Shiny |
 | [Fiji Earthquake Classification](#fiji-earthquake-classification) | Can depth and location predict how strong an earthquake is? | R |
 
 <a id="corporate-risk-scanner"></a>
@@ -75,7 +75,7 @@ A Tableau dashboard built on NOAA data for Middlesex County, NJ, going back to 1
 
 <a id="misinformation-search-tracker"></a>
 
-### Misinformation Search Tracker
+### Social Media Misinformation Tracker
 
 An R Shiny app that Bornita Chowdhury and I built using five years of Google Trends data on ten misinformation topics, including election fraud, chemtrails and QAnon. You can compare topics over time, see state-level maps, and find which topic is searched most in each state.
 
