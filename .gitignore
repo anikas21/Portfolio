@@ -1,0 +1,7 @@
+# macOS system files
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
